@@ -12,6 +12,12 @@ Finish everything here before you report the griffin’s death to the Nilfgaardi
 - [x] A Frying Pan, Spick and Span
 - [x] Scavenger Hunt: Viper School Gear
 
+**Treasure hunts (not missable, good early money)**
+
+- [x] Temerian Valuables
+- [ ] Dirty Funds
+- [ ] Deserter Gold
+
 **Gwent**
 
 - [x] Beat the scholar in the inn (Zoltan card)
