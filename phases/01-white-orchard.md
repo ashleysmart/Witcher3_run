@@ -4,16 +4,18 @@ Finish everything here before you report the griffin’s death to the Nilfgaardi
 
 **Quests that vanish**
 
-- [ ] Missing in Action
-- [ ] On Death’s Bed
-- [ ] Twisted Firestarter
-- [ ] Precious Cargo
-- [ ] Contract: Devil by the Well (can wait, but it fails at On Thin Ice)
+- [x] Missing in Action
+- [x] On Death’s Bed
+- [x] Twisted Firestarter
+- [x] Precious Cargo
+- [x] Contract: Devil by the Well
+- [x] A Frying Pan, Spick and Span
+- [x] Scavenger Hunt: Viper School Gear
 
 **Gwent**
 
-- [ ] Beat the scholar in the inn (Zoltan card)
-- [ ] Buy every card from the innkeeper
+- [x] Beat the scholar in the inn (Zoltan card)
+- [ ] Buy the innkeeper’s five cards: Blue Stripes Commando, Catapult, Crinfrid Reavers Dragon Hunter, Decoy, Foltest: Lord Commander of the North
 
 **Gear**
 
@@ -22,12 +24,12 @@ Finish everything here before you report the griffin’s death to the Nilfgaardi
 
 **Places of Power (6)**
 
-- [ ] Igni: White Orchard cemetery, north of the Mill, guarded by a wraith
-- [ ] Aard: just north of the cemetery, by a ghoul nest
-- [ ] Axii: forest west of the Mill, wolves
-- [ ] Quen: east of Cackler Bridge, ghouls
-- [ ] Quen: south of Broken Bridge, near the map edge
-- [ ] Yrden: east of the Abandoned Village, then south, guarded by a bear
+- [x] Igni: White Orchard cemetery, north of the Mill, guarded by a wraith
+- [x] Aard: just north of the cemetery, by a ghoul nest
+- [x] Axii: forest west of the Mill, wolves
+- [x] Quen: east of Cackler Bridge, ghouls
+- [x] Quen: south of Broken Bridge, near the map edge
+- [x] Yrden: east of the Abandoned Village, then south, guarded by a bear
 
 **SAVE, then leave**
 

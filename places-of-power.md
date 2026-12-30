@@ -6,12 +6,12 @@ Draw from each stone the first time you see it. The same stones appear in the ph
 
 Phase: [01-white-orchard](phases/01-white-orchard.md)
 
-- [ ] Igni: White Orchard cemetery, north of the Mill, guarded by a wraith
-- [ ] Aard: just north of the cemetery, by a ghoul nest
-- [ ] Axii: forest west of the Mill, wolves
-- [ ] Quen: east of Cackler Bridge, ghouls
-- [ ] Quen: south of Broken Bridge, near the map edge
-- [ ] Yrden: east of the Abandoned Village, then south, guarded by a bear
+- [x] Igni: White Orchard cemetery, north of the Mill, guarded by a wraith
+- [x] Aard: just north of the cemetery, by a ghoul nest
+- [x] Axii: forest west of the Mill, wolves
+- [x] Quen: east of Cackler Bridge, ghouls
+- [x] Quen: south of Broken Bridge, near the map edge
+- [x] Yrden: east of the Abandoned Village, then south, guarded by a bear
 
 ## Velen (6)
 
