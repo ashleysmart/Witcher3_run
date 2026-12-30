@@ -25,8 +25,8 @@ Finish everything here before you report the griffin’s death to the Nilfgaardi
 
 **Gear**
 
-- [ ] Craft the Serpentine silver sword
-- [ ] Craft the Serpentine steel sword
+- [x] Craft the Serpentine silver sword
+- [x] Craft the Serpentine steel sword
 
 **Places of Power (6)**
 
