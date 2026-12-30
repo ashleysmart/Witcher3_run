@@ -36,6 +36,7 @@ Run the Baron and Keira stories side by side, and send Keira to Kaer Morhen.
 **Done along the way**
 
 - [x] The Nilfgaardian Connection
+- [x] Hunting a Witch
 - [x] Funeral Pyres
 - [x] Treasure hunt: The Things Men Do for Coin...
 
