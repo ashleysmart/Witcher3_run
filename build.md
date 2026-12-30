@@ -4,7 +4,7 @@ Goal: missed dodges don't hurt much, signs do the work, and potions and bombs se
 
 ## Skill order
 
-Current state: level 3, 8 ability points earned, 1 unspent.
+Current state: 9 ability points earned, five skill slots and two mutagen slots open.
 
 | Order | Skill | Rank | Tree | What it adds |
 | --- | --- | --- | --- | --- |
@@ -25,6 +25,25 @@ Some later skills may need a linking skill first. Follow the lines on the tree.
 - Skill slots open at 2, 4, 6, 8, 10, 12, 15, 18, 22, 26 and 30 ability points.
 - Mutagen slots open at about 3, 9, 16 and 28 points.
 - Put blue mutagens beside sign skills and green ones beside alchemy skills.
+
+## Delusion (Axii in conversations)
+
+Delusion only counts in dialogue while it sits in a skill slot. If an Axii line shows in red, it isn't slotted or its rank is too low.
+
+From 10 points, keep it in the sixth slot. Before that, swap it in for these:
+
+| Where | Rank | Note |
+| --- | --- | --- |
+| Fake Papers, shady merchant (Velen) | 1 | **Don't use it.** It buys the pass and ends the quest early |
+| Deadly Crossing, Troll Bridge (Velen) | not confirmed | Sends the bandits away |
+| Racists of Novigrad | 1 | |
+| Novigrad drunk bothering a woman | 1 | |
+| A Warm Welcome, road southwest of Wheat Fields (Novigrad) | 2 | |
+| Face Me if You Dare!, Silverton (Novigrad) | 2 | Third meeting with Ronvid |
+| Of Swords and Dumplings, the merchant (Novigrad) | 2 | The only way to talk him round |
+| Contract: Deadly Delights, the Madame (Novigrad) | 2 | |
+
+This list is not complete. Get rank 2 before Novigrad.
 
 ## Fight plan
 
