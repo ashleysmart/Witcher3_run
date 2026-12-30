@@ -28,6 +28,8 @@ Every gwent card and where to get it: [Gwent cards](gwent.md)
 
 Skill order and fight plan: [Build](build.md)
 
+What to keep, sell or dismantle: [Inventory guide](inventory.md)
+
 ## Rules for the whole run
 
 - **Remastered quests and items match the original**, so older checklists still work. The skill tree is new, so ignore old skill builds.
