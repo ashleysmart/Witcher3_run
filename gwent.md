@@ -21,11 +21,11 @@ Cards are grouped by where you get them, region by region. "(2 of 3)" means the 
 
 ### White Orchard inn: buy from the innkeeper (later, the trader outside)
 
-- [ ] Blue Stripes Commando (3 of 3), Northern Realms
-- [ ] Catapult (1 of 2), Northern Realms
-- [ ] Crinfrid Reavers Dragon Hunter (1 of 3), Northern Realms
-- [ ] Decoy (1 of 3), Neutral
-- [ ] Foltest: Lord Commander of the North, Northern Realms
+- [x] Blue Stripes Commando (3 of 3), Northern Realms
+- [x] Catapult (1 of 2), Northern Realms
+- [x] Crinfrid Reavers Dragon Hunter (1 of 3), Northern Realms
+- [x] Decoy (1 of 3), Neutral
+- [x] Foltest: Lord Commander of the North, Northern Realms
 
 ## Velen (31)
 

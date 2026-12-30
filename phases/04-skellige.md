@@ -11,7 +11,8 @@ Finish the whole succession story and The Last Wish on this visit.
 - [ ] King’s Gambit. SAVE, then help Cerys: her route passes the Kaer Trolde cellar Place of Power. Don’t walk away from both candidates
 - [ ] Coronation
 - [ ] Main story: Missing Persons, Nameless, The Calm Before the Storm
-- [ ] The Last Wish, as soon as Yennefer offers it. It fails at Ugly Baby
+- [ ] The Last Wish, as soon as Yennefer offers it. It fails at Ugly Baby. **Romance: Yennefer.** SAVE before the ending, then tell her you love her
+- [ ] After The Last Wish, give Yennefer the crystal bird skull at her inn on Ard Skellig
 - [ ] Flesh for Sale in Trottheim, Faroe
 - [ ] In the Heart of the Woods. SAVE; the trophy version sides with Sven
 
