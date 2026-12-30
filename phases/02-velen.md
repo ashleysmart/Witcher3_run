@@ -18,15 +18,24 @@ Run the Baron and Keira stories side by side, and send Keira to Kaer Morhen.
 - [ ] Wild at Heart: refuse Margrit's bribe and keep searching
 - [ ] Contract: The Beast of Honorton. Where the Cat and Wolf Play... starts straight after it and fails if you leave the area. Spare Gaetan to open Take What You Want
 
-**Roadside events: act when you see them, don't ride past**
+**Roadside events: finish the scene before you leave**
 
-- [ ] At the Mercy of Strangers
-- [ ] A Dog's Life
-- [ ] Caravan Attack
-- [ ] Death by Fire
-- [ ] Highway Robbery
-- [ ] Looters (Codgers' Quarry)
-- [ ] Man's Best Friend
+- [x] At the Mercy of Strangers: John Verdun freed
+- [ ] John Verdun's camp, northwest of Ursten: find the Letter from Toben (after you can cross the river)
+- [ ] Man's Best Friend: hut northwest of Mulbrydale. Kill the wild dog, talk through the door at once, give food
+- [ ] Death by Fire: road northeast of Hanged Man's Tree, west of Codgers' Quarry. Pick "There's a third option", kill the bandits, break the door with Aard, talk to the elf
+- [ ] Looters II: Codgers' Quarry. Go in with weapons sheathed, kill the alghouls
+- [ ] Looters I: wooded road east of Heatherton
+- [ ] Looters III: Toderas. Confront both groups
+- [ ] A Dog's Life: road east of Oreton. Kill the wolves before the dog dies, then follow it
+- [ ] Caravan Attack: northwest of Marauders' Bridge. Keep both merchants alive
+- [ ] Highway Robbery: road between Crow's Perch and Boatmakers' Hut
+- [ ] Deadly Crossing: Troll Bridge, southwest of Crow's Perch. Clear the group west of Dragonslayer's Grotto soon after
+- [ ] Face Me if You Dare!: bridge south of Crow's Perch. Spare Ronvid in the first two duels
+
+**Done along the way**
+
+- [x] Funeral Pyres
 
 **Do these early**
 
