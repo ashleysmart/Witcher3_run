@@ -39,8 +39,8 @@ Finish everything here before you report the griffin’s death to the Nilfgaardi
 
 **Missable items**
 
-- [ ] Crystal bird skull: on the ground in the bushes near the opening campfire. Use Witcher Senses
-- [ ] Thaler’s monocle: in the riverside hut from A Frying Pan, Spick and Span
+- [x] Crystal bird skull: on the ground in the bushes near the opening campfire. Use Witcher Senses
+- [x] Thaler’s monocle: in the riverside hut from A Frying Pan, Spick and Span
 
 **SAVE, then leave**
 
