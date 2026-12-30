@@ -4,11 +4,13 @@ Finish everything here before you report the griffin’s death to the Nilfgaardi
 
 **Quests that vanish**
 
-- [ ] Missing in Action
-- [ ] On Death’s Bed
-- [ ] Twisted Firestarter
-- [ ] Precious Cargo
-- [ ] Contract: Devil by the Well (can wait, but it fails at On Thin Ice)
+- [x] Missing in Action
+- [x] On Death’s Bed
+- [x] Twisted Firestarter
+- [x] Precious Cargo
+- [x] Contract: Devil by the Well
+- [x] A Frying Pan, Spick and Span
+- [x] Scavenger Hunt: Viper School Gear
 
 **Gwent**
 

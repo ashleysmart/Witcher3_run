@@ -27,7 +27,7 @@ This plan aims for the ending where Ciri becomes a witcher. The choices below de
 **Gate 3: before On Thin Ice**
 
 - [ ] Reason of State finished
-- [ ] Contract: Devil by the Well finished
+- [x] Contract: Devil by the Well finished
 - [ ] 25 Places of Power drawn
 - [ ] Superior Griffin crafted at level 26
 - [ ] SAVE before telling Avallac’h you’re ready
