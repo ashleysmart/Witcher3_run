@@ -15,7 +15,7 @@ Finish everything here before you report the griffin’s death to the Nilfgaardi
 **Treasure hunts (not missable, good early money)**
 
 - [x] Temerian Valuables
-- [ ] Dirty Funds
+- [x] Dirty Funds
 - [x] Deserter Gold
 
 **Gwent**
