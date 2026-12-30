@@ -64,11 +64,11 @@ Cards are grouped by where you get them, region by region. "(2 of 3)" means the 
 
 ### Inn at the Crossroads: buy from the innkeeper
 
-- [ ] Commander's Horn (1 of 3), Neutral
-- [ ] Emhyr var Emreis: Emperor of Nilfgaard, Nilfgaard
-- [ ] Impera Brigade Guard (2 of 4), Nilfgaard
-- [ ] Nausicaa Cavalry Rider (2 of 3), Nilfgaard
-- [ ] Siege Engineer, Nilfgaard
+- [x] Commander's Horn (1 of 3), Neutral
+- [x] Emhyr var Emreis: Emperor of Nilfgaard, Nilfgaard
+- [x] Impera Brigade Guard (2 of 4), Nilfgaard
+- [x] Nausicaa Cavalry Rider (2 of 3), Nilfgaard
+- [x] Siege Engineer, Nilfgaard
 
 ### Lindenvale: buy from the merchant
 
@@ -84,8 +84,8 @@ Cards are grouped by where you get them, region by region. "(2 of 3)" means the 
 
 ### Midcopse: buy from the shopkeeper
 
-- [ ] Crinfrid Reavers Dragon Hunter (3 of 3), Northern Realms
-- [ ] Morteisen, Nilfgaard
+- [x] Crinfrid Reavers Dragon Hunter (3 of 3), Northern Realms
+- [x] Morteisen, Nilfgaard
 - [ ] Poor Fucking Infantry (4 of 4), Northern Realms
 
 ### Oreton: beat the boatwright
@@ -283,7 +283,7 @@ Beat any merchant, innkeeper or craftsman who has no named card above. Each give
 - [ ] Clear Weather (3 of 3)
 - [ ] Emiel Regis Rohellec Terzieff
 - [ ] Impenetrable Fog (3 of 3)
-- [ ] Torrential Rain (3 of 3)
+- [x] Torrential Rain (3 of 3)
 - [ ] Villentretenmerth
 
 ### Northern Realms
@@ -311,11 +311,11 @@ Beat any merchant, innkeeper or craftsman who has no named card above. Each give
 - [ ] Dol Blathanna Scout (2 of 3)
 - [ ] Dwarven Skirmisher (1 of 3)
 - [ ] Dwarven Skirmisher (2 of 3)
-- [ ] Elven Skirmisher (2 of 3)
+- [x] Elven Skirmisher (2 of 3)
 - [ ] Elven Skirmisher (3 of 3)
 - [ ] Filavandrel aen Fidháil
 - [ ] Havekar Healer (1 of 3)
-- [ ] Havekar Smuggler (2 of 3)
+- [x] Havekar Smuggler (2 of 3)
 - [ ] Ida Emean aep Sivney
 - [ ] Riordain
 - [ ] Toruviel
@@ -338,7 +338,7 @@ Beat any merchant, innkeeper or craftsman who has no named card above. Each give
 - [ ] Griffin
 - [ ] Imlerith
 - [ ] Kayran
-- [ ] Nekker (3 of 3)
+- [x] Nekker (3 of 3)
 - [ ] Plague Maiden
 - [ ] Vampire: Garkain
 - [ ] Wyvern
