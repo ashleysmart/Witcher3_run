@@ -46,7 +46,9 @@ Finish everything here before you report the griffin’s death to the Nilfgaardi
 
 - [x] Finish The Beast of White Orchard and meet Yennefer
 - [x] Answer Voorhis in Vizima: Aryan spared, left with Roche, saved Triss, Síle escaped, Letho alive
-- [ ] In Vizima palace, beat the Nilfgaardian nobleman at gwent before leaving for Velen
+- [ ] Loot the chests in Yennefer’s room, Vizima: Armor of a Thousand Flowers, White Tiger of the West and their swords (you can return for them)
+- [ ] Vizima garden: hidden button on a column opens a secret room with an old letter (you can return)
+- [ ] Vizima garden: beat the Nilfgaardian nobleman at gwent, after talking to Yennefer (you can return with a stronger deck)
 
 ---
 
