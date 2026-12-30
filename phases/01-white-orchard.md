@@ -1,0 +1,39 @@
+# Phase 1: White Orchard (levels 1–4)
+
+Finish everything here before you report the griffin’s death to the Nilfgaardian captain.
+
+**Quests that vanish**
+
+- [ ] Missing in Action
+- [ ] On Death’s Bed
+- [ ] Twisted Firestarter
+- [ ] Precious Cargo
+- [ ] Contract: Devil by the Well (can wait, but it fails at On Thin Ice)
+
+**Gwent**
+
+- [ ] Beat the scholar in the inn (Zoltan card)
+- [ ] Buy every card from the innkeeper
+
+**Gear**
+
+- [ ] Craft the Serpentine silver sword
+- [ ] Craft the Serpentine steel sword
+
+**Places of Power (6)**
+
+- [ ] Igni: White Orchard cemetery, north of the Mill, guarded by a wraith
+- [ ] Aard: just north of the cemetery, by a ghoul nest
+- [ ] Axii: forest west of the Mill, wolves
+- [ ] Quen: east of Cackler Bridge, ghouls
+- [ ] Quen: south of Broken Bridge, near the map edge
+- [ ] Yrden: east of the Abandoned Village, then south, guarded by a bear
+
+**SAVE, then leave**
+
+- [ ] Finish The Beast of White Orchard and meet Yennefer
+- [ ] In Vizima palace, beat the Nilfgaardian nobleman at gwent before leaving for Velen
+
+---
+
+[Overview](../README.md) | [Places of Power](../places-of-power.md) | [Next](02-velen.md)
