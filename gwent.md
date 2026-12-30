@@ -64,11 +64,11 @@ Cards are grouped by where you get them, region by region. "(2 of 3)" means the 
 
 ### Inn at the Crossroads: buy from the innkeeper
 
-- [ ] Commander's Horn (1 of 3), Neutral
-- [ ] Emhyr var Emreis: Emperor of Nilfgaard, Nilfgaard
-- [ ] Impera Brigade Guard (2 of 4), Nilfgaard
-- [ ] Nausicaa Cavalry Rider (2 of 3), Nilfgaard
-- [ ] Siege Engineer, Nilfgaard
+- [x] Commander's Horn (1 of 3), Neutral
+- [x] Emhyr var Emreis: Emperor of Nilfgaard, Nilfgaard
+- [x] Impera Brigade Guard (2 of 4), Nilfgaard
+- [x] Nausicaa Cavalry Rider (2 of 3), Nilfgaard
+- [x] Siege Engineer, Nilfgaard
 
 ### Lindenvale: buy from the merchant
 
