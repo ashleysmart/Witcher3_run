@@ -84,8 +84,8 @@ Cards are grouped by where you get them, region by region. "(2 of 3)" means the 
 
 ### Midcopse: buy from the shopkeeper
 
-- [ ] Crinfrid Reavers Dragon Hunter (3 of 3), Northern Realms
-- [ ] Morteisen, Nilfgaard
+- [x] Crinfrid Reavers Dragon Hunter (3 of 3), Northern Realms
+- [x] Morteisen, Nilfgaard
 - [ ] Poor Fucking Infantry (4 of 4), Northern Realms
 
 ### Oreton: beat the boatwright
@@ -311,11 +311,11 @@ Beat any merchant, innkeeper or craftsman who has no named card above. Each give
 - [ ] Dol Blathanna Scout (2 of 3)
 - [ ] Dwarven Skirmisher (1 of 3)
 - [ ] Dwarven Skirmisher (2 of 3)
-- [ ] Elven Skirmisher (2 of 3)
+- [x] Elven Skirmisher (2 of 3)
 - [ ] Elven Skirmisher (3 of 3)
 - [ ] Filavandrel aen Fidháil
 - [ ] Havekar Healer (1 of 3)
-- [ ] Havekar Smuggler (2 of 3)
+- [x] Havekar Smuggler (2 of 3)
 - [ ] Ida Emean aep Sivney
 - [ ] Riordain
 - [ ] Toruviel
