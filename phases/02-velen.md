@@ -15,7 +15,7 @@ Run the Baron and Keira stories side by side, and send Keira to Kaer Morhen.
 **Instant fails: SAVE first**
 
 - [ ] Bitter Harvest: if the brother-in-law dies, Fake Papers fails too
-- [ ] Wild at Heart: refuse Margrit's bribe and keep searching
+- [ ] Wild at Heart: refuse Margrit's bribe and keep searching. Paused after tracking the werewolf; return at level 7
 - [ ] Contract: The Beast of Honorton. Where the Cat and Wolf Play... starts straight after it and fails if you leave the area. Spare Gaetan to open Take What You Want
 
 **Roadside events: finish the scene before you leave**
@@ -78,7 +78,7 @@ Run the Baron and Keira stories side by side, and send Keira to Kaer Morhen.
 
 **Gear and gwent**
 
-- [ ] Buy Griffin maps 1 and 2 from the Midcopse armorer
+- Optional: Griffin maps 1 and 2 from the Midcopse armorer. They only add map markers; the diagrams are in the same places without them
 - [x] Cat maps 1 and 2 bought in Blackbough (Adalbert Kermith's First and Second Map). For the Cat set in mop-up
 - [ ] Craft basic Griffin at level 11
 - [ ] Finish Yoana’s Master Armorer quest at Crow’s Perch
