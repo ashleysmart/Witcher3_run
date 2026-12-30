@@ -44,7 +44,8 @@ Finish everything here before you report the griffin’s death to the Nilfgaardi
 
 **SAVE, then leave**
 
-- [ ] Finish The Beast of White Orchard and meet Yennefer
+- [x] Finish The Beast of White Orchard and meet Yennefer
+- [x] Answer Voorhis in Vizima: Aryan spared, left with Roche, saved Triss, Síle escaped, Letho alive
 - [ ] In Vizima palace, beat the Nilfgaardian nobleman at gwent before leaving for Velen
 
 ---
