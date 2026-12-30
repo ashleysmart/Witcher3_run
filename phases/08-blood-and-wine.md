@@ -6,7 +6,6 @@ Start with Envoys, Wineboys. Playing this last also lets your main-story ending 
 
 - [ ] Kill Golyat with a crossbow bolt in the opening fight. SAVE before entering Toussaint
 - [ ] Amidst the Mill’s Grist, before Wine is Sacred
-- [ ] Where the Cat and Wolf Play: don’t leave the area once it starts
 - [ ] There Can Be Only One: show all five virtues
 - [ ] Wine Wars: solve both vineyards’ problems before handing in either
 - [ ] Master Master Master Master!, which unlocks the grandmaster smith and gear hunts
