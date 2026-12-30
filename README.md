@@ -17,6 +17,10 @@ Play White Orchard, Velen, Novigrad, Skellige, back to Novigrad, Kaer Morhen, Is
 
 All 30 stones by region: [Places of Power](places-of-power.md)
 
+Every gwent card and where to get it: [Gwent cards](gwent.md)
+
+Skill order and fight plan: [Build](build.md)
+
 ## Rules for the whole run
 
 - **Remastered quests and items match the original**, so older checklists still work. The skill tree is new, so ignore old skill builds.
