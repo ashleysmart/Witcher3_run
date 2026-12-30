@@ -44,6 +44,9 @@ Run the Baron and Keira stories side by side, and send Keira to Kaer Morhen.
 - [ ] Lynch Mob, before A Favor for a Friend
 - [ ] Hazardous Goods, before Ghosts of the Past
 - [ ] Thou Shalt Not Pass, before finishing Fake Papers
+- [ ] In the Eternal Fire's Shadow (Devil's Pit, level 15), before Fencing Lessons in Novigrad
+- [ ] Last Rites: at night near Blackbough, after Defender of the Faith
+- [ ] Races: Crow's Perch, before the Isle of Mists
 
 **Baron**
 
