@@ -13,8 +13,8 @@ Do not start Following the Thread yet. It can wipe out Flesh for Sale, which is 
 
 **Triss**
 
-- [ ] A Matter of Life and Death. SAVE before the party, then win all three gwent matches (Milva, Vampire: Bruxa, Dandelion) before following Triss into the maze. These cards have no second chance
-- [ ] Now or Never. Ask her to stay only if you’re choosing her romance. Romancing both Triss and Yennefer leaves you with neither
+- [ ] A Matter of Life and Death. SAVE before the party, then win all three gwent matches (Milva, Vampire: Bruxa, Dandelion) before following Triss into the maze. These cards have no second chance. Don’t kiss Triss in the maze
+- [ ] Now or Never. **Romance: Yennefer.** SAVE before the docks. Do not tell Triss you love her; let her leave, or stay as a friend
 
 **Dandelion and Zoltan**
 

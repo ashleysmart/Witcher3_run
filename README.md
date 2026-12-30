@@ -3,6 +3,13 @@ Plan to 100% run the Witcher3 remastered switch 2
 
 Play White Orchard, Velen, Novigrad, Skellige, back to Novigrad, Kaer Morhen, Isle of Mists, endgame, Hearts of Stone, then Blood and Wine. Tick every box in a phase before opening the next.
 
+## Choices for this run
+
+- Romance: Yennefer
+- Ending: Ciri becomes a witcher
+- Letho: alive
+- Gear: Griffin
+
 ## Phases
 
 - [ ] [Phase 1: White Orchard (levels 1–4)](phases/01-white-orchard.md)
