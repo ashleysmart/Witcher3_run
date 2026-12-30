@@ -79,6 +79,7 @@ Run the Baron and Keira stories side by side, and send Keira to Kaer Morhen.
 **Gear and gwent**
 
 - [ ] Buy Griffin maps 1 and 2 from the Midcopse armorer
+- [x] Cat maps 1 and 2 bought in Blackbough (Adalbert Kermith's First and Second Map). For the Cat set in mop-up
 - [ ] Craft basic Griffin at level 11
 - [ ] Finish Yoana’s Master Armorer quest at Crow’s Perch
 - [ ] Beat the Velen gwent players, including the boatwright, Old Sage and Haddy

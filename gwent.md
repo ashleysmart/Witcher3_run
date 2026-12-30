@@ -283,7 +283,7 @@ Beat any merchant, innkeeper or craftsman who has no named card above. Each give
 - [ ] Clear Weather (3 of 3)
 - [ ] Emiel Regis Rohellec Terzieff
 - [ ] Impenetrable Fog (3 of 3)
-- [ ] Torrential Rain (3 of 3)
+- [x] Torrential Rain (3 of 3)
 - [ ] Villentretenmerth
 
 ### Northern Realms
@@ -338,7 +338,7 @@ Beat any merchant, innkeeper or craftsman who has no named card above. Each give
 - [ ] Griffin
 - [ ] Imlerith
 - [ ] Kayran
-- [ ] Nekker (3 of 3)
+- [x] Nekker (3 of 3)
 - [ ] Plague Maiden
 - [ ] Vampire: Garkain
 - [ ] Wyvern
