@@ -16,7 +16,7 @@ Finish everything here before you report the griffin’s death to the Nilfgaardi
 
 - [x] Temerian Valuables
 - [ ] Dirty Funds
-- [ ] Deserter Gold
+- [x] Deserter Gold
 
 **Gwent**
 
