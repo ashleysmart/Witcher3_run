@@ -21,7 +21,7 @@ Finish everything here before you report the griffin’s death to the Nilfgaardi
 **Gwent**
 
 - [x] Beat the scholar in the inn (Zoltan card)
-- [ ] Buy the innkeeper’s five cards: Blue Stripes Commando, Catapult, Crinfrid Reavers Dragon Hunter, Decoy, Foltest: Lord Commander of the North
+- [x] Buy the innkeeper’s five cards: Blue Stripes Commando, Catapult, Crinfrid Reavers Dragon Hunter, Decoy, Foltest: Lord Commander of the North
 
 **Gear**
 
