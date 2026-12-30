@@ -22,7 +22,7 @@ Run the Baron and Keira stories side by side, and send Keira to Kaer Morhen.
 
 - [x] At the Mercy of Strangers: John Verdun freed
 - [ ] John Verdun's camp, northwest of Ursten: find the Letter from Toben (after you can cross the river)
-- [ ] Man's Best Friend: hut northwest of Mulbrydale. Kill the wild dog, talk through the door at once, give food
+- [x] Man's Best Friend: hut northwest of Mulbrydale. Kill the wild dog, talk through the door at once, give food
 - [ ] Death by Fire: road northeast of Hanged Man's Tree, west of Codgers' Quarry. Pick "There's a third option", kill the bandits, break the door with Aard, talk to the elf
 - [ ] Looters II: Codgers' Quarry. Go in with weapons sheathed, kill the alghouls
 - [ ] Looters I: wooded road east of Heatherton
