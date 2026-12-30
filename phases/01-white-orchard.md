@@ -37,6 +37,11 @@ Finish everything here before you report the griffin’s death to the Nilfgaardi
 - [x] Quen: south of Broken Bridge, near the map edge
 - [x] Yrden: east of the Abandoned Village, then south, guarded by a bear
 
+**Missable items**
+
+- [ ] Crystal bird skull: on the ground in the bushes near the opening campfire. Use Witcher Senses
+- [ ] Thaler’s monocle: in the riverside hut from A Frying Pan, Spick and Span
+
 **SAVE, then leave**
 
 - [ ] Finish The Beast of White Orchard and meet Yennefer
